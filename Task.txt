@@ -1,0 +1,8 @@
+Assignment-01     01/09/26
+
+Class Definitions:
+Write a TypeScript class called Bus with the properties make, model, and year. Implement a constructor that initializes these properties when a Bus object is created.
+
+Using HTML and JavaScript, make a web application that takes in information about the bus (Bus Make, Model, Year) and then displays it on the page. 
+It should have a Next button and a Prev button 
+It should also display the index of the currently displayed Bus information

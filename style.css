@@ -1,0 +1,23 @@
+body {
+  display: flex;             
+  align-items: center;  
+  flex-direction: column;     
+  gap: 10px;                
+  justify-content: center;  
+
+}
+
+.input_area {
+  display: flex;             
+  align-items: center;  
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;                
+}
+
+.indexing {
+  display: flex;             
+  align-items: center;       
+  gap: 5px;                
+  justify-content: center;  
+}

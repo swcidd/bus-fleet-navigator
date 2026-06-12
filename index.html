@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Bus Entry System</h1>
+    <div class="input_area">
+        <input type="text" id="makeInput" placeholder="Enter Bus Make"><br>
+        <input type="text" id="modelInput" placeholder="Enter Bus Model"><br>
+        <input type="number" id="yearInput" placeholder="Enter Bus Year"><br>
+        <button id="submitBtn">Submit Bus</button>
+    </div>
+
+    <div>
+        <p><strong>Bus Make:</strong> <span id="displayMake">-</span></p>
+        <p><strong>Bus Model:</strong> <span id="displayModel">-</span></p>
+        <p><strong>Bus Year:</strong> <span id="displayYear">-</span></p>   
+    </div>
+
+    <div class="indexing">
+    <button id="prevBtn">Previous</button>
+    <span id="displayIndex">0</span>
+    <button id="nextBtn">Next</button>
+    </div>
+
+    <script src="./bus.js"></script>
+</body>
+</html>
